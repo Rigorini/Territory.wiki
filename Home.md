@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://github.com/Rigorini/Territory/blob/main/client/public/favicon.svg" width="120" alt="Territory logo">
+</p>
+
 # Territory Register – User Manual
 
 This manual explains how to use the Territory Register: first sign-in, user roles, and every feature of the application.
